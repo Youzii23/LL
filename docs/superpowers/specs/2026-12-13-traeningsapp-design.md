@@ -1,6 +1,6 @@
 # Træningsapp: design
 
-Dato: 2026-12-13 · Status: udkast til godkendelse
+Dato: 2026-12-13 · Status: godkendt
 
 ## Formål og hvorfor
 
@@ -187,8 +187,9 @@ Hver øvelse har:
 
 ## Sådan køres appen (v1)
 
-Appen køres med Expo Go på brugerens iPhone. Det kræver, at udviklingsserveren (`npx expo start`)
-kører et sted, som telefonen kan nå. Se det åbne spørgsmål nedenfor.
+**Besluttet af brugeren:** brugeren henter koden til sin egen computer, kører `npm install`
+og `npx expo start` og scanner QR-koden med Expo Go på sin iPhone. README skal forklare det trin for trin.
+Projektet skal derfor bruge en Expo SDK-version, som den aktuelle Expo Go i App Store understøtter.
 
 ## Overladt til udvikleren
 
